@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维场景取材与搭建"
+  short_description: "从简短描述或参考资料出发，寻找素材、建模并验证静态或漫游场景"
+  default_prompt: "用 $build-3d-scenes 把这处旧码头做成可漫游的三维场景，先利用现有资料补足主要视角。"
